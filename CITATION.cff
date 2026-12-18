@@ -1,0 +1,9 @@
+cff-version: 1.2.0
+message: "Please cite the study and include the draft version when reporting results."
+authors:
+  - name: Zernik Labs
+title: "The missing approval"
+version: "1.0"
+date-released: 2026-12-18
+url: "https://zerniklabs.com/archive/Missing-approval"
+repository-code: "https://github.com/zerniklabs/the-missing-approval"
