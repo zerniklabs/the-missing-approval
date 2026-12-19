@@ -17,10 +17,14 @@ Public examples 04, 09 and 10 match BIP 174 by Ava Chow, https://github.com/bitc
 
 ## Citation
 
-Zernik Labs. The missing approval. Draft 1.0, 18 December 2026. https://zerniklabs.com/archive/Missing-approval
+Zernik Labs. The missing approval. Draft 1.0, 18 December 2026. https://doi.org/10.5281/zenodo.25420243
 
 See citation.bib for BibTeX and CITATION.cff for citation metadata. The December 18 revision clarified counts and added replication materials without changing measurements.
 
 ## Review
 
 Compare your results against the expected totals above. Report discrepancies to contact@zerniklabs.com with the runtime versions, the affected fixture and route, and the expected and actual counts. Use synthetic examples only. Never send private keys, recovery phrases or wallet files.
+
+## Reuse
+
+Zernik Labs licenses its original code under MIT and its original documentation and data under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). See [LICENSE](LICENSE) for file coverage. The bundled libraries and BIP 174 examples retain their [third-party terms](NOTICES.txt).
