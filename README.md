@@ -1,5 +1,5 @@
 # Zernik Labs · The missing approval · 1.0
-[Study](https://zerniklabs.com/archive/Missing-approval) · [Data dictionary](https://zerniklabs.com/data) · [Arabic summary](https://zerniklabs.com/data-ar)
+[Study](https://zerniklabs.com/archive/Missing-approval) · [Data dictionary](https://zerniklabs.com/data)
 
 Does a wallet file keep an extra approval after another program rewrites it? This kit checks five software paths. Of the 360 clean cases, 216 retained the approval and 144 lost it. These counts describe the tested files and software versions only.
 
